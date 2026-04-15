@@ -10,7 +10,7 @@
     "browserify-sign": "^2.3.0",
     "elliptic": "^6.5.7",
     "express": "^4.19.2",
-    "follow-redirects": "^1.15.6",
+    "follow-redirects": "^1.16.0",
     "ip": "^1.1.9",
     "lodash": "^4.17.21",
     "micromatch": "^4.0.8",
